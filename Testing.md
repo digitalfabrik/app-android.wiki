@@ -1,0 +1,1 @@
+In order to help testing the Android application, please register at https://play.google.com/apps/testing/tuerantuer.app.integreat and install the current version in the Play Store.
